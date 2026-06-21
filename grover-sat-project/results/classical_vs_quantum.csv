@@ -1,0 +1,5 @@
+instance_name,num_vars,dpll_assignment_tries,grover_oracle_calls
+3var_1sol,3,5,2
+4var_1sol,4,4,3
+5var_1sol,5,5,4
+4var_multisol,4,4,2

@@ -1,0 +1,5 @@
+instance_name,num_vars,oracle_depth,oracle_gate_count,full_depth,full_gate_count,success_probability
+3var_1sol,3,37,73,89,183,0.943359375
+4var_1sol,4,40,85,137,320,0.9609375
+5var_1sol,5,42,93,190,473,1.0
+4var_multisol,4,38,77,88,200,0.947265625

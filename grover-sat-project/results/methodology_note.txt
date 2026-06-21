@@ -1,0 +1,4 @@
+METHODOLOGY NOTE:
+This comparison analyzes the query complexity (the number of classical database/state checks or variable assignments versus the number of quantum oracle calls) between the classical DPLL backtracking SAT-solver and Grover's quantum search algorithm.
+
+It does NOT compare wall-clock runtime. Since Grover's algorithm is executed on a classical simulator (Aer), simulating the quantum state vectors classically introduces exponential overhead, making the classical solver orders of magnitude faster in wall-clock time. The speedup analyzed here is the theoretical query complexity advantage (quadratic query reduction), which is the standard theoretical benchmark in quantum computation literature.
